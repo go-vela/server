@@ -1,3 +1,12 @@
+> [!IMPORTANT]
+> 🧊 **This project is archived and no longer developed or maintained by Target.** 🧊
+>
+> Target has discontinued public investment in Vela and is no longer accepting contributions here.
+>
+> As free, open-source software, you're welcome to fork and continue development independently. To avoid confusion with Target's internal fork, please rename and rebrand any fork before publishing it.
+>
+> The README as of the archival date is preserved unchanged below for historical reference.
+
 # server
 
 [![license](https://img.shields.io/crates/l/gl.svg)](../LICENSE)
